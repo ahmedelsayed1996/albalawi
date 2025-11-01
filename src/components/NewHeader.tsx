@@ -11,6 +11,7 @@ import { FC, useEffect, useRef, useState } from "react";
 // import { AppDispatch } from "../store";
 import useCurrentLang from "../hooks/useCurrentLang"
 import React from "react";
+import { useTranslation } from "react-i18next";
 
 const NewHeader: FC = () => {
   const [isActive, setIsActive] = useState<boolean>(false);
@@ -27,7 +28,8 @@ const NewHeader: FC = () => {
   // const { tokenMainSite } = parseCookies();
   // const dispatch = useDispatch<AppDispatch>();
   const locale = useCurrentLang();
-  const language = useCurrentLang();
+  const [language, setLanguage] = useState("en");
+  const { t, i18n } = useTranslation();
   const profileRef = useRef<HTMLDivElement>(null);
   const burgerRef = useRef<HTMLDivElement>(null);
   // const displayUserInfo = useSelector((state: any) => state.displayUser);
@@ -88,8 +90,16 @@ const NewHeader: FC = () => {
 
   const handleClickLang = () => {
     setShowLanguage(!showLanguage);
-    setShowUserData(false);
+    // setShowUserData(false);
   };
+
+  const switchLanguage = (lang: string) => {
+    setShowLanguage(!showLanguage);
+    i18n.changeLanguage(lang);
+    document.dir = lang === "ar" ? "rtl" : "ltr";
+    document.documentElement.lang = lang;
+
+  }
   const handleClickUser = () => {
     setShowUserData(!showUserData);
     setShowLanguage(false);
@@ -133,7 +143,7 @@ const NewHeader: FC = () => {
 
   return (
     <header className="bg-white leading-10">
-    {/* <header className="bg-white leading-10 sticky top-0 z-10"> */}
+      {/* <header className="bg-white leading-10 sticky top-0 z-10"> */}
       <nav className="relative bg-white shadow ">
         <div className="@container/main px-6 md:px-12 lg:px-20 py-2 xl:py-0 mx-auto">
           <div className={`xl:flex xl:items-center lg:justify-between xl:justify-between  xl:${locale == "ar" ? "gap-0" : "gap-8"}`}>
@@ -210,8 +220,7 @@ const NewHeader: FC = () => {
                       : "font-semibold text-black"
                       }`}
                   >
-                    {/* {t("home")} */}
-                    Home
+                    {t("navbar.home")}
                   </a>
                   <a
                     href={`/${language}`}
@@ -221,41 +230,37 @@ const NewHeader: FC = () => {
                       : "font-semibold text-black"
                       }`}
                   >
-                    {/* {t("home")} */}
-                    About-Us
+                    {t("navbar.about")}
                   </a>
                   <a
                     href={`/${language}/`}
                     onClick={() => setIsOpen(!isOpen)}
                     className={`px-4 py-2 text-base  max-md:px-2.5 max-md:py-2 hover:bg-[#3E841D] hover:text-white rounded-md  ${currentPath.includes("university")
-                        ? "font-bold text-[#3E841D]"
-                        : "font-semibold text-black"
+                      ? "font-bold text-[#3E841D]"
+                      : "font-semibold text-black"
                       }`}
                   >
-                    {/* {t("Universities")} */}
-                    Vision & Mission
+                    {t("navbar.vision")}
                   </a>
                   <a
                     href={`/${language}/`}
                     onClick={() => setIsOpen(!isOpen)}
                     className={`px-4 py-2 text-base  max-md:px-2.5 max-md:py-2 hover:bg-[#3E841D] hover:text-white rounded-md  ${currentPath.includes("language-schools")
-                        ? "font-bold text-[#3E841D]"
-                        : "font-semibold text-black"
+                      ? "font-bold text-[#3E841D]"
+                      : "font-semibold text-black"
                       }`}
                   >
-                    {/* {t("institutes")} */}
-                    Our Services
+                    {t("navbar.services")}
                   </a>
                   <a
                     href={`/${language}/`}
                     onClick={() => setIsOpen(!isOpen)}
                     className={`px-4 py-2 text-base  max-md:px-2.5 max-md:py-2 hover:bg-[#3E841D] hover:text-white rounded-md  ${currentPath.includes("contact")
-                        ? "font-bold text-[#3E841D]"
-                        : "font-semibold text-black"
+                      ? "font-bold text-[#3E841D]"
+                      : "font-semibold text-black"
                       }`}
                   >
-                    {/* {t("contact")} */}
-                    Contact-Us
+                    {t("navbar.contact")}
                   </a>
                 </div>
                 {/* popup language */}
@@ -264,93 +269,102 @@ const NewHeader: FC = () => {
             </div>
             <div className="flex gap-2">
               {/* <div className=""> */}
-                <div
-                  x-data="{ isActive: false }"
-                  className="items-center md:ps-8 relative"
-                >
-                  {/* popup language */}
-                  <div className="inline-flex items-center overflow-hidden rounded-md border  border-gray-200">
-                    <button
-                      onClick={handleClickLang}
-                      className="text-sm md:text-base text-black bg-secondColor hover:bg-gray-50 hover:text-gray-700 flex justify-center items-center py-1 px-1"
-                    >
-                      {language === "en" ? <img
-                        src="/images/uk.png"
+              <div
+                x-data="{ isActive: false }"
+                className="items-center md:ps-8 relative"
+              >
+                {/* popup language */}
+                <div className="inline-flex items-center overflow-hidden rounded-md border  border-gray-200">
+                  <button
+                    onClick={handleClickLang}
+                    className="text-sm md:text-base text-black bg-secondColor hover:bg-gray-50 hover:text-gray-700 flex justify-center items-center py-1 px-1 cursor-pointer"
+                  >
+                    {language === "en" ?
+                      <img
+                        src="./uk.png"
                         // src="/images/us.svg"
                         alt="EN flag"
                         width={32}
                         height={32}
                         className="rounded-l md:mx-2"
                       /> : <img
-                        src="https://api.eduxa.com/upload/ar.png"
+                        src="./ar.png"
                         alt="AR flag"
                         width={32}
                         height={32}
                         className="rounded-full md:mx-2"
                       />}
-                      {language === "en" ? "English" : "Arabic"}
+                    {language === "en" ? "English" : "Arabic"}
 
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        className="h-4 w-4"
-                        viewBox="0 0 20 20"
-                        fill="currentColor"
-                      >
-                        <path
-                          fillRule="evenodd"
-                          d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
-                          clipRule="evenodd"
-                        />
-                      </svg>
-                    </button>
-                  </div>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      className="h-4 w-4"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        fillRule="evenodd"
+                        d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+                        clipRule="evenodd"
+                      />
+                    </svg>
+                  </button>
+                </div>
 
-                  <div
-                    className="absolute start-0 md:start-10 mt-2 w-24 rounded-md border-gray-100 bg-white shadow-lg z-50"
-                    role="menu"
-                    x-show="isActive"
-                  >
-                    {showLanguage ? (
-                      <div className="p-2 ">
-                        <div className="flex justify-start items-center">
-                          <a
-                            href={`/ar/${window.location.pathname.slice(4)}`}
-                            className="rounded-lg px-1 pe-2 py-2 text-sm text-gray-500 hover:bg-gray hover:text-gray-700 flex items-center"
-                          >
-                            <img
-                              src="https://api.eduxa.com/upload/ar.png"
-                              alt="AR flag"
-                              width={32}
-                              height={32}
-                              className="rounded-full mx-2"
-                            />
-                            AR
-                          </a>
-                        </div>
-                        <div className="flex justify-start items-center">
-                          <a
-                            href={`/en/${window.location.pathname.slice(4)}`}
-                            className="  rounded-lg px-1 pe-2 py-2 text-sm text-gray-500 hover:bg-gray hover:text-gray-700 flex items-center"
-                          >
-                            <img
-                              src="/images/uk.png"
-                              alt="EN flag"
-                              width={32}
-                              height={32}
-                              className="rounded-full mx-2"
-                            />
-                            EN
-                          </a>
+                <div
+                  className="absolute start-0 md:start-10 mt-2 w-24 rounded-md border-gray-100 bg-white shadow-lg z-50 cursor-pointer"
+                  role="menu"
+                  x-show="isActive"
+                >
+                  {showLanguage ? (
+                    <div className="p-2 ">
+                      <div className="flex justify-start items-center">
+                        <div
+                          onClick={() => {
+                            setLanguage("ar");
+                            switchLanguage("ar");
+                          }}
+                          // href={`/ar/${window.location.pathname.slice(4)}`}
+                          className="rounded-lg px-1 pe-2 py-2 text-sm text-gray-500 hover:bg-gray-100 hover:text-gray-700 flex items-center"
+                        >
+                          <img
+                            src="./ar.png"
+                            alt="AR flag"
+                            width={32}
+                            height={32}
+                            className="rounded-full mx-2"
+                          />
+                          AR
                         </div>
                       </div>
-                    ) : (
-                      ""
-                    )}
-                  </div>
+                      <div className="flex justify-start items-center">
+                        <div
+                          onClick={() => {
+                            switchLanguage("en");
+                            setLanguage("en");
+                          }}
+                          // href={`/en/${window.location.pathname.slice(4)}`}
+                          className="  rounded-lg px-1 pe-2 py-2 text-sm text-gray-500 hover:bg-gray-100 hover:text-gray-700 flex items-center"
+                        >
+                          <img
+                            src="./uk.png"
+                            alt="EN flag"
+                            width={32}
+                            height={32}
+                            className="rounded-full mx-2"
+                          />
+                          EN
+                        </div>
+                      </div>
+                    </div>
+                  ) : (
+                    ""
+                  )}
                 </div>
+              </div>
               {/* </div> */}
               <div className="bg-[#3E841D] px-2 py-0 rounded-md text-white">
-                Appointment
+                {t("navbar.btn")}
               </div>
             </div>
           </div>

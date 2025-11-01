@@ -1,7 +1,8 @@
 import React, { useState } from 'react'
+import { useTranslation } from 'react-i18next';
 
 function CoreValues() {
-    const [language, setLanguage] = useState("en")
+    const { t, i18n } = useTranslation();
     return (
         <div className="relative bg-neutral-50 ">
             {/* <div className="flex justify-center items-center pb-14 w-full   ">
@@ -24,12 +25,12 @@ function CoreValues() {
                 <div className="grid gap-2 lg:gap-7 px-5 lg:px-16 xl:px-28 py-0 grid-cols-[repeat(4,1fr)] max-md:grid-cols-[repeat(2,1fr)]  max-sm:grid-cols-[1fr] my-5">
                     <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
-                            className={`absolute flex ${language == "en" ? "left-[17px]" : "left-[-70px]"
+                            className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}
                         >
                             <div className="h-40 -rotate-45 bg-slate-100 rounded-[35px] w-[70px]" />
                             <div
-                                className={`flex absolute justify-center items-center p-3.5 bg-[#1E3A8A] shadow-lg h-[58px] ${language == "en" ? "left-[39px]" : "left-[132px]"
+                                className={`flex absolute justify-center items-center p-3.5 bg-[#1E3A8A] shadow-lg h-[58px] ${i18n.language == "en" ? "left-[39px]" : "left-[132px]"
                                     } rounded-[29px] top-[84px] w-[58px]`}
                             >
                                 <div>
@@ -49,12 +50,12 @@ function CoreValues() {
                     </div>
                     <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
-                            className={`absolute flex ${language == "en" ? "left-[17px]" : "left-[-70px]"
+                            className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}
                         >
                             <div className="h-40 -rotate-45 bg-slate-100 rounded-[35px] w-[70px]" />
                             <div
-                                className={`flex absolute justify-center items-center p-3.5 bg-[#3B82F6] shadow-lg h-[58px] ${language == "en" ? "left-[39px]" : "left-[132px]"
+                                className={`flex absolute justify-center items-center p-3.5 bg-[#3B82F6] shadow-lg h-[58px] ${i18n.language == "en" ? "left-[39px]" : "left-[132px]"
                                     } rounded-[29px] top-[84px] w-[58px]`}
                             >
                                 <div>
@@ -74,12 +75,12 @@ function CoreValues() {
                     </div>
                     <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
-                            className={`absolute flex ${language == "en" ? "left-[17px]" : "left-[-70px]"
+                            className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}
                         >
                             <div className="h-40 -rotate-45 bg-slate-100 rounded-[35px] w-[70px]" />
                             <div
-                                className={`flex absolute justify-center items-center p-3.5 bg-[#0EA5E9] shadow-lg h-[58px] ${language == "en" ? "left-[39px]" : "left-[132px]"
+                                className={`flex absolute justify-center items-center p-3.5 bg-[#0EA5E9] shadow-lg h-[58px] ${i18n.language == "en" ? "left-[39px]" : "left-[132px]"
                                     } rounded-[29px] top-[84px] w-[58px]`}
                             >
                                 <div>
@@ -99,23 +100,23 @@ function CoreValues() {
                     </div>
                     <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
-                            className={`absolute flex ${language == "en" ? "left-[17px]" : "left-[-70px]"
+                            className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}
                         >
                             <div className="h-40 -rotate-45 bg-slate-100 rounded-[35px] w-[70px]" />
                             <div
-                                className={`flex absolute justify-center items-center p-3.5 bg-[#F59E0B] shadow-lg h-[58px] ${language == "en" ? "left-[39px]" : "left-[132px]"
+                                className={`flex absolute justify-center items-center p-3.5 bg-[#F59E0B] shadow-lg h-[58px] ${i18n.language == "en" ? "left-[39px]" : "left-[132px]"
                                     } rounded-[29px] top-[84px] w-[58px]`}
                             >
                                 <div>
                                     <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
                                         <g filter="url(#filter0_d_93_171)">
-                                            <rect x="7" y="3" width="58" height="58" rx="29" fill="#F59E0B" shape-rendering="crispEdges" />
+                                            <rect x="7" y="3" width="58" height="58" rx="29" fill="#F59E0B" shapeRendering="crispEdges" />
                                             <path d="M41.9999 45C41.9999 45.2652 41.8946 45.5196 41.707 45.7071C41.5195 45.8947 41.2651 46 40.9999 46H30.9999C30.7347 46 30.4803 45.8947 30.2928 45.7071C30.1053 45.5196 29.9999 45.2652 29.9999 45C29.9999 44.7348 30.1053 44.4805 30.2928 44.2929C30.4803 44.1054 30.7347 44 30.9999 44H40.9999C41.2651 44 41.5195 44.1054 41.707 44.2929C41.8946 44.4805 41.9999 44.7348 41.9999 45ZM46.9999 29C47.0042 30.6671 46.6276 32.3131 45.8989 33.8124C45.1701 35.3117 44.1085 36.6248 42.7949 37.6513C42.5493 37.8395 42.35 38.0815 42.2122 38.3585C42.0744 38.6356 42.0018 38.9406 41.9999 39.25V40C41.9999 40.5305 41.7892 41.0392 41.4141 41.4142C41.0391 41.7893 40.5304 42 39.9999 42H31.9999C31.4695 42 30.9608 41.7893 30.5857 41.4142C30.2106 41.0392 29.9999 40.5305 29.9999 40V39.25C29.9997 38.9443 29.9294 38.6426 29.7944 38.3683C29.6594 38.094 29.4633 37.8542 29.2212 37.6675C27.9109 36.6471 26.85 35.3419 26.1186 33.8509C25.3873 32.3599 25.0047 30.722 24.9999 29.0613C24.9674 23.1038 29.7824 18.1425 35.7349 18C37.2016 17.9647 38.6605 18.2231 40.0259 18.76C41.3912 19.297 42.6353 20.1016 43.685 21.1266C44.7347 22.1516 45.5687 23.3762 46.138 24.7284C46.7073 26.0805 47.0003 27.5329 46.9999 29ZM44.9999 29C45.0003 27.7996 44.7605 26.6112 44.2946 25.5049C43.8288 24.3985 43.1464 23.3965 42.2875 22.5579C41.4286 21.7193 40.4106 21.0609 39.2934 20.6217C38.1762 20.1824 36.9825 19.971 35.7824 20C30.9074 20.115 26.9737 24.1738 26.9999 29.0488C27.0045 30.407 27.3179 31.7464 27.9165 32.9656C28.5151 34.1849 29.3831 35.252 30.4549 36.0863C30.9367 36.4608 31.3264 36.9406 31.5942 37.489C31.862 38.0374 32.0008 38.6398 31.9999 39.25V40H39.9999V39.25C40.0013 38.638 40.1425 38.0344 40.4126 37.4853C40.6827 36.9361 41.0747 36.4559 41.5587 36.0813C42.6338 35.2411 43.5027 34.1663 44.0991 32.9391C44.6955 31.7118 45.0036 30.3645 44.9999 29ZM42.9862 27.8325C42.7269 26.3841 42.03 25.05 40.9895 24.0096C39.9489 22.9693 38.6146 22.2728 37.1662 22.0138C37.0367 21.9919 36.9041 21.9958 36.7761 22.0252C36.6481 22.0546 36.5271 22.1089 36.4201 22.1851C36.3131 22.2612 36.2221 22.3577 36.1524 22.469C36.0826 22.5803 36.0355 22.7043 36.0137 22.8338C35.9918 22.9633 35.9957 23.0958 36.0251 23.2238C36.0545 23.3519 36.1088 23.4728 36.185 23.5798C36.2611 23.6869 36.3576 23.7778 36.4689 23.8476C36.5802 23.9173 36.7042 23.9644 36.8337 23.9863C38.9049 24.335 40.6624 26.0925 41.0137 28.1675C41.0532 28.4004 41.174 28.6118 41.3545 28.7642C41.535 28.9166 41.7637 29.0001 41.9999 29C42.0564 28.9997 42.1128 28.9951 42.1687 28.9863C42.4301 28.9416 42.663 28.795 42.8163 28.5787C42.9696 28.3623 43.0307 28.0939 42.9862 27.8325Z" fill="white" />
                                         </g>
                                         <defs>
-                                            <filter id="filter0_d_93_171" x="0" y="0" width="72" height="72" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-                                                <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                            <filter id="filter0_d_93_171" x="0" y="0" width="72" height="72" filterUnits="userSpaceOnUse" colorInterpolationFilters="sRGB">
+                                                <feFlood floodOpacity="0" result="BackgroundImageFix" />
                                                 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
                                                 <feOffset dy="4" />
                                                 <feGaussianBlur stdDeviation="3.5" />
@@ -141,12 +142,12 @@ function CoreValues() {
                 <div className="grid gap-2 lg:gap-7 px-5 lg:px-16 xl:px-28 py-0 grid-cols-[repeat(4,1fr)] max-md:grid-cols-[repeat(2,1fr)]  max-sm:grid-cols-[1fr] my-5">
                     <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
-                            className={`absolute flex ${language == "en" ? "left-[17px]" : "left-[-70px]"
+                            className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}
                         >
                             <div className="h-40 -rotate-45 bg-slate-100 rounded-[35px] w-[70px]" />
                             <div
-                                className={`flex absolute justify-center items-center p-3.5 bg-[#10B981] shadow-lg h-[58px] ${language == "en" ? "left-[39px]" : "left-[132px]"
+                                className={`flex absolute justify-center items-center p-3.5 bg-[#10B981] shadow-lg h-[58px] ${i18n.language == "en" ? "left-[39px]" : "left-[132px]"
                                     } rounded-[29px] top-[84px] w-[58px]`}
                             >
                                 <div>
@@ -166,12 +167,12 @@ function CoreValues() {
                     </div>
                     <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
-                            className={`absolute flex ${language == "en" ? "left-[17px]" : "left-[-70px]"
+                            className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}
                         >
                             <div className="h-40 -rotate-45 bg-slate-100 rounded-[35px] w-[70px]" />
                             <div
-                                className={`flex absolute justify-center items-center p-3.5 bg-[#8B5CF6] shadow-lg h-[58px] ${language == "en" ? "left-[39px]" : "left-[132px]"
+                                className={`flex absolute justify-center items-center p-3.5 bg-[#8B5CF6] shadow-lg h-[58px] ${i18n.language == "en" ? "left-[39px]" : "left-[132px]"
                                     } rounded-[29px] top-[84px] w-[58px]`}
                             >
                                 <div>
@@ -191,12 +192,12 @@ function CoreValues() {
                     </div>
                     <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
-                            className={`absolute flex ${language == "en" ? "left-[17px]" : "left-[-70px]"
+                            className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}
                         >
                             <div className="h-40 -rotate-45 bg-slate-100 rounded-[35px] w-[70px]" />
                             <div
-                                className={`flex absolute justify-center items-center p-3.5 bg-[#EA580C] shadow-lg h-[58px] ${language == "en" ? "left-[39px]" : "left-[132px]"
+                                className={`flex absolute justify-center items-center p-3.5 bg-[#EA580C] shadow-lg h-[58px] ${i18n.language == "en" ? "left-[39px]" : "left-[132px]"
                                     } rounded-[29px] top-[84px] w-[58px]`}
                             >
                                 <div>
@@ -216,12 +217,12 @@ function CoreValues() {
                     </div>
                     <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
-                            className={`absolute flex ${language == "en" ? "left-[17px]" : "left-[-70px]"
+                            className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}
                         >
                             <div className="h-40 -rotate-45 bg-slate-100 rounded-[35px] w-[70px]" />
                             <div
-                                className={`flex absolute justify-center items-center p-3.5 bg-[#334155] shadow-lg h-[58px] ${language == "en" ? "left-[39px]" : "left-[132px]"
+                                className={`flex absolute justify-center items-center p-3.5 bg-[#334155] shadow-lg h-[58px] ${i18n.language == "en" ? "left-[39px]" : "left-[132px]"
                                     } rounded-[29px] top-[84px] w-[58px]`}
                             >
                                 <div>

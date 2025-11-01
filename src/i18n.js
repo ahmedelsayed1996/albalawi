@@ -1,51 +1,84 @@
 import i18n from "i18next";
 import { initReactI18next } from "react-i18next";
 
-// the translations
-// (tip move them in a JSON file and import them,
-// or even better, manage them separated from your code: https://react.i18next.com/guides/multiple-translation-files)
-const resources = {
-  en: {
-    translation: {
-      navbar: { home: "Home", about: "About-Us", contact: "Contact-Us", services: "Our Services", vision: "Vision and Mission" },
-      "Welcome": "Welcome to React and react-i18next"
-    }
-  },
-  ar: {
-    translation: {
-      navbar: { home: "الرئيسة", about: "من نحن", contact: "تواصل معنا", services: "خدماتنا", vision: "رؤيتنا" },
-      "Welcome": "مرحب بك ف العالم الجديد"
-    }
-  }
-};
-
-// i18n
-//   .use(initReactI18next) // passes i18n down to react-i18next
-//   .init({
-//     resources,
-//     lng: "en",
-//     // language to use, more information here: https://www.i18next.com/overview/configuration-options#languages-namespaces-resources
-//     // you can use the i18n.changeLanguage function to change the language manually: https://www.i18next.com/overview/api#changelanguage
-//     // if you're using a language detector, do not define the lng option
-
-//     interpolation: {
-//       escapeValue: false // react already safes from xss
-//     }
-//   });
 i18n
   .use(initReactI18next) // passes i18n down to react-i18next
   .init({
     resources: {
       en: {
         translation: {
-          navbar: { home: "Home", about: "About-Us", contact: "Contact-Us", services: "Our Services", vision: "Vision and Mission" },
-          "Welcome": "Welcome to React and react-i18next"
+          navbar: { home: "Home", about: "About-Us", contact: "Contact-Us", services: "Our Services", vision: "Vision and Mission",btn:"Appointment" },
+          hero: {
+            head: "Feisal Al-Balawi Law Firm is one of the leading legal offices in the Kingdom of Saudi Arabia. The firm brings together a team of qualified lawyers and consultants dedicated to providing comprehensive and professional legal solutions that meet the needs of individuals, corporations, and government entities",
+            prev: "Book Your Consultation Now",
+            head2: "Feisal Al-Balawi Law Firm and Notarization",
+            head3: "Established Legal Expertise with a Renewed Professional Vision"
+          },
+          about: {
+            head: "About Us",
+            title: "Office Introduction",
+            paragraph: "Feisal Al-Balawi Law Firm and Notarization was established in 2016 in Riyadh to provide comprehensive legal services for individuals and businesses across the Kingdom.The firm comprises a team of competent and experienced lawyers and legal consultants across various branches of law. This diversity has enabled the firm to build a broad knowledge base, allowing it to deliver tailored legal solutions that meet client needs with the highest levels of quality and accuracy",
+            title2: "Our Work Philosophy",
+            paragraph2: "We believe that trust is the foundation of every client relationship, and that successful legal work depends on professionalism, confidentiality, and attention to detail.",
+            paragraph3: "Therefore, we strive to deliver every service with a spirit of commitment and an institutional approach that balances legal expertise with technological advancement"
+          },
+          services: {
+            title: "Legal Consultations",
+            title2: "Pleading before judicial authorities",
+            title3: "Preparing legal studies",
+            title4: "Preparing statements of claim and objection",
+            title5: "Drafting and reviewing contracts",
+            title6: "Documentation and Real Estate Registration Services",
+            title7: "Arbitration and Dispute Resolution",
+            prev: "Providing accurate legal and Sharia advice in various disciplines, supported by deep experience and a comprehensive understanding of Saudi regulations.",
+            prev2: "Representing clients before courts of all levels and relevant committees, drafting legal memoranda, and following up on cases until final judgments are issued.",
+            prev3: "Analyzing relevant issues and regulations to prepare in-depth legal studies that contribute to supporting legal decisions and procedures.",
+            prev4: "Drafting statements of claim, objection and legal pleadings with high efficiency in accordance with the requirements of the judicial authorities.",
+            prev5: "Preparing, drafting, and reviewing all types of contracts and agreements in a way that preserves the rights of the parties and reduces legal risks.",
+            prev6: `Providing documentation services approved by the Ministry of Justice and the General Authority for Real Estate 
+            • Notarization of powers of attorney, declarations, and contracts 
+            • Notarization of company contracts, mortgages, and commercial agreements.
+            • Electronic notarization services through judicial platforms.• Real estate registration.`,
+            prev7: "Providing arbitration and legal mediation services to resolve commercial and civil disputes in a professional and fast manner.",
+          }
         }
       },
       ar: {
         translation: {
-          navbar: { home: "الرئيسة", about: "من نحن", contact: "تواصل معنا", services: "خدماتنا", vision: "رؤيتنا" },
-          "Welcome": "مرحب بك ف العالم الجديد"
+          navbar: { home: "الرئيسة", about: "من نحن", contact: "تواصل معنا", services: "خدماتنا", vision: "رؤيتنا",btn:"احجز ميعاد" },
+          hero: {
+            head: "مكتب فيصل البلوي للمحاماة من المكاتب القانونية الرائدة في المملكة العربية السعودية. يضم المكتب فريقًا من المحامين والمستشارين المؤهلين، ملتزمين بتقديم حلول قانونية شاملة ومهنية تلبي احتياجات الأفراد والشركات والجهات الحكومية",
+            prev: "احجز استشارتك الآن",
+            head2: "مكتب فيصل البلوي للمحاماة والتوثيق",
+            head3: "خبرة قانونية راسخة برؤية مهنية متجددة"
+          },
+          about: {
+            head: "نبذة عنا",
+            title: "نبذة عن المكتب",
+            paragraph: "تأسس مكتب فيصل بن سليمان البلوي للمحاماة والتوثيق عام 2016م بمدينة الرياض، لتقديم خدمات قانونية متكاملة لقطاع الأفراد والأعمال في جميع أنحاء المملكة. يضم المكتب فريقًا من المحامين والمستشارين ذوي الكفاءة والخبرة في مختلف فروع القانون، مما مكّنه من بناء قاعدة معرفية واسعة تُسهم في إيجاد حلول قانونية متعددة تناسب احتياجات العملاء وتحقق مصالحهم بأعلى درجات الجودة والدقة.",
+            title2: "فلسفة عملنا",
+            paragraph2: "نؤمن بأن الثقة أساس كل علاقة مع العميل، وأن العمل القانوني الناجح يعتمد على الاحترافية والسرية والاهتمام بالتفاصيل.",
+            paragraph3: "لذلك، نسعى جاهدين لتقديم كل خدمة بروح الالتزام ونهج مؤسسي يوازن بين الخبرة القانونية والتقدم التكنولوجي"
+          },
+          services: {
+            title: "الاستشارات القانونية",
+            title2: "الترافع أمام الجهات القضائية",
+            title3: "إعداد الدراسات القانونية",
+            title4: "إعداد لوائح الدعاوى والاعتراضات",
+            title5: "صياغة ومراجعة العقود",
+            title6: "خدمات التوثيق والتسجيل العقاري",
+            title7: "التحكيم وفض المنازعات",
+            prev: "تقديم استشارات قانونية وشرعية دقيقة في مختلف التخصصات، مدعومة بخبرة عميقة وفهم شامل للأنظمة السعودية",
+            prev2: "تمثيل العملاء أمام المحاكم بجميع درجاتها واللجان المختصة، وصياغة المذكرات القانونية، ومتابعة القضايا حتى صدور الأحكام النهائية",
+            prev3: "تحليل القضايا والأنظمة ذات الصلة لإعداد دراسات قانونية معمقة تُسهم في دعم القرارات والإجراءات القانونية",
+            prev4: "صياغة لوائح الدعاوى والاعتراضات والمذكرات القانونية بكفاءة عالية وفقًا لمتطلبات الجهات القضائية",
+            prev5: "إعداد وصياغة و مراجعة جميع أنواع العقود والاتفاقيات بما يحفظ حقوق الأطراف ويقلل من المخاطر القانونية",
+            prev6: `تقديم خدمات التوثيق المعتمدة من وزارة العدل والهيئة العامة للعقارات.
+• توثيق الوكالات والإقرارات والعقود.
+• توثيق عقود الشركات والرهون العقارية والاتفاقيات التجارية.
+• خدمات التوثيق الإلكتروني عبر المنصات القضائية. • تسجيل العقارات.`,
+            prev7: "تقديم خدمات التحكيم والوساطة القانونية لحل النزاعات التجارية والمدنية بشكل احترافي وسريع.",
+          }
         }
       }
     },

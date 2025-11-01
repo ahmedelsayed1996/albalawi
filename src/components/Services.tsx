@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import useCurrentLang from "../hooks/useCurrentLang";
 import React, { useState } from "react";
 // import { usePathname } from "next/navigation";
@@ -5,16 +6,17 @@ import React, { useState } from "react";
 
 function Services() {
   const [activeIndex, setActiveIndex] = useState<number>(0);
+  const { t, i18n } = useTranslation();
   // const t = useTranslations("commonQuest");
 
   const faqItems = [
-    { title: "Legal Consultations", content: "Providing accurate legal and Sharia advice in various disciplines, supported by deep experience and a comprehensive understanding of Saudi regulations." },
-    { title: "Pleading before judicial authorities", content: "Representing clients before courts of all levels and relevant committees, drafting legal memoranda, and following up on cases until final judgments are issued." },
-    { title: "Preparing legal studies", content: "Analyzing relevant issues and regulations to prepare in-depth legal studies that contribute to supporting legal decisions and procedures." },
-    { title: "Preparing statements of claim and objection", content: "Drafting statements of claim, objection and legal pleadings with high efficiency in accordance with the requirements of the judicial authorities." },
-    { title: "Drafting and reviewing contracts", content: "Preparing, drafting, and reviewing all types of contracts and agreements in a way that preserves the rights of the parties and reduces legal risks." },
-    { title: "Documentation and Real Estate Registration Services", content: "Providing documentation services approved by the Ministry of Justice and the General Authority for Real Estate • Notarization of powers of attorney, declarations, and contracts • Notarization of company contracts, mortgages, and commercial agreements.• Electronic notarization services through judicial platforms.• Real estate registration." },
-    { title: "Arbitration and Dispute Resolution", content: "Providing arbitration and legal mediation services to resolve commercial and civil disputes in a professional and fast manner." }
+    { title: t("services.title"), content: t("services.prev") },
+    { title: t("services.title2"), content: t("services.prev2") },
+    { title: t("services.title3"), content: t("services.prev3") },
+    { title: t("services.title4"), content: t("services.prev4") },
+    { title: t("services.title5"), content: t("services.prev5") },
+    { title: t("services.title6"), content: t("services.prev6") },
+    { title: t("services.title7"), content: t("services.prev7") }
   ];
   // const c = useTranslations("CommonQuestion");
   const language = useCurrentLang();
@@ -34,15 +36,14 @@ function Services() {
       <div className="flex flex-col flex-1 gap-2  max-md:w-full ">
         <div className="flex w-full">
           <div className="py-0 ps-3.5 text-xl border-solid border-s-[5px] border-s-[#3E841D] text-zinc-900 max-sm:py-0 max-sm:pr-5 max-sm:pl-3.5">
-            {/* {c("head")} */}
-            Services
+            {t("navbar.services")}
           </div>
         </div>
 
         <img src="/servicesbanner.png" width={800} height={500} alt="flag" className="mt-9 h-[600px] w-[811px] " />
       </div >
       <div className="flex flex-col flex-1 gap-5 max-md:w-full">
-        { faqItems.map((item, index) => {
+        {faqItems.map((item, index) => {
           const isOpen = index === activeIndex;
           return (
             <div

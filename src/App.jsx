@@ -9,7 +9,6 @@ import CoreValues from './components/CoreValues';
 import Contact from './components/Contact';
 
 function App() {
-  const [count, setCount] = useState(0);
   const { t, i18n } = useTranslation();
   // console.log("hello world")
   return (
@@ -20,7 +19,6 @@ function App() {
       <Services />
       <CoreValues />
       <Contact />
-      <h1 className='text-black font-bold text-4xl'>{t('Welcome')}</h1>
     </>
   )
 }
