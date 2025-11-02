@@ -32,10 +32,10 @@ function Services() {
   };
 
   return (
-    < section className="flex justify-between gap-10   px-10 lg:px-20 xl:px-28 py-12  max-sm:px-[25px] xl:py-16 my-0  max-md:flex-col  bg-neutral-50" >
+    < section className="flex justify-between gap-10   px-10 lg:px-20 xl:px-28 py-12  max-sm:px-[25px] xl:py-16 my-0  max-md:flex-col  bg-white" >
       <div className="flex flex-col flex-1 gap-2  max-md:w-full ">
         <div className="flex w-full">
-          <div className="py-0 ps-3.5 text-xl border-solid border-s-[5px] border-s-[#3E841D] text-zinc-900 max-sm:py-0 max-sm:pr-5 max-sm:pl-3.5">
+          <div className="font-medium text-xl sm:text-xl md:text-3xl leading text-start border-s-4 border-[#3E841D] border-solid ps-2">
             {t("navbar.services")}
           </div>
         </div>

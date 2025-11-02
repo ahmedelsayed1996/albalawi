@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 function About() {
     const { t, i18n } = useTranslation();
     return (
-        <section className="py-12  bg-neutral-50 ">
+        <section className="py-12  bg-white ">
             {/* match page width */}
             <div className="w-full  px-5 lg:px-16 xl:px-28">
                 <div className="grid grid-cols-1 md:grid-cols-2 items-start gap-4">

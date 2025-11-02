@@ -4,19 +4,11 @@ import { useTranslation } from 'react-i18next';
 function CoreValues() {
     const { t, i18n } = useTranslation();
     return (
-        <div className="relative bg-neutral-50 ">
-            {/* <div className="flex justify-center items-center pb-14 w-full   ">
-                <div
-                    className=" px-5 lg:px-16 xl:px-28 py-2 w-full "
-                >
-                        <div className="ps-3.5 font-medium text-center text-3xl text-black border-s-[5px] border-s-[#3E841D] w-full">
-                            Our Core Values
-                        </div>
-                </div>
-            </div> */}
+        <div className="relative bg-white ">
             <div className="flex flex-col gap-4 items-center w-full py-8">
                 <div className="py-0 pr-1 ps-2.5 font-medium text-3xl border-solid border-s-[5px] border-s-[#3E841D] text-zinc-900">
-                    Our Core Values
+                    
+                    {t("values.title")} 
                 </div>
             </div>
 
@@ -42,9 +34,9 @@ function CoreValues() {
                             </div>
                         </div>
                         <div className="flex flex-col gap-1 p-5 pt-40">
-                            <div className="text-xl font-bold text-zinc-900">Professionalism</div>
+                            <div className="text-xl font-bold text-zinc-900">{t("values.head")} </div>
                             <div className="text-base font-normal tracking-wide leading-6 text-zinc-800">
-                                Performing Tasks According to the Highest Legal and Ethical Standards
+                                {t("values.prev")}
                             </div>
                         </div>
                     </div>
@@ -67,9 +59,9 @@ function CoreValues() {
                             </div>
                         </div>
                         <div className="flex flex-col gap-1 p-5 pt-40">
-                            <div className="text-xl font-bold text-zinc-900">Integrity</div>
+                            <div className="text-xl font-bold text-zinc-900">{t("values.head2")}</div>
                             <div className="text-base font-normal tracking-wide leading-6 text-zinc-800">
-                                Full commitment to transparency and honesty in every procedure and
+                                {t("values.prev2")}
                             </div>
                         </div>
                     </div>
@@ -92,9 +84,9 @@ function CoreValues() {
                             </div>
                         </div>
                         <div className="flex flex-col gap-1 p-5 pt-40">
-                            <div className="text-xl font-bold text-zinc-900">Credibility</div>
+                            <div className="text-xl font-bold text-zinc-900">{t("values.head3")}</div>
                             <div className="text-base font-normal tracking-wide leading-6 text-zinc-800">
-                                Mutual trust between client and firm is the foundation of every relationship.
+                                {t("values.prev3")}
                             </div>
                         </div>
                     </div>
@@ -132,9 +124,9 @@ function CoreValues() {
                             </div>
                         </div>
                         <div className="flex flex-col gap-1 p-5 pt-40">
-                            <div className="text-xl font-bold text-zinc-900">Creativity</div>
+                            <div className="text-xl font-bold text-zinc-900">{t("values.head4")}</div>
                             <div className="text-base font-normal tracking-wide leading-6 text-zinc-800">
-                                Innovating practical and effective legal solutions suited to each case.
+                                {t("values.prev4")}
                             </div>
                         </div>
                     </div>
@@ -159,9 +151,9 @@ function CoreValues() {
                             </div>
                         </div>
                         <div className="flex flex-col gap-1 p-5 pt-40">
-                            <div className="text-xl font-bold text-zinc-900">Professionalism</div>
+                            <div className="text-xl font-bold text-zinc-900">{t("values.head5")}</div>
                             <div className="text-base font-normal tracking-wide leading-6 text-zinc-800">
-                                Performing Tasks According to the Highest Legal and Ethical Standards
+                                {t("values.prev5")}
                             </div>
                         </div>
                     </div>
@@ -184,9 +176,9 @@ function CoreValues() {
                             </div>
                         </div>
                         <div className="flex flex-col gap-1 p-5 pt-40">
-                            <div className="text-xl font-bold text-zinc-900">Integrity</div>
+                            <div className="text-xl font-bold text-zinc-900">{t("values.head6")}</div>
                             <div className="text-base font-normal tracking-wide leading-6 text-zinc-800">
-                                Full commitment to transparency and honesty in every procedure and
+                                {t("values.prev6")}
                             </div>
                         </div>
                     </div>
@@ -209,9 +201,9 @@ function CoreValues() {
                             </div>
                         </div>
                         <div className="flex flex-col gap-1 p-5 pt-40">
-                            <div className="text-xl font-bold text-zinc-900">Credibility</div>
+                            <div className="text-xl font-bold text-zinc-900">{t("values.head7")}</div>
                             <div className="text-base font-normal tracking-wide leading-6 text-zinc-800">
-                                Mutual trust between client and firm is the foundation of every relationship.
+                                {t("values.prev7")}
                             </div>
                         </div>
                     </div>
@@ -234,9 +226,9 @@ function CoreValues() {
                             </div>
                         </div>
                         <div className="flex flex-col gap-1 p-5 pt-40">
-                            <div className="text-xl font-bold text-zinc-900">Creativity</div>
+                            <div className="text-xl font-bold text-zinc-900">{t("values.head5")}</div>
                             <div className="text-base font-normal tracking-wide leading-6 text-zinc-800">
-                                Innovating practical and effective legal solutions suited to each case.
+                                {t("values.prev8")}
                             </div>
                         </div>
                     </div>

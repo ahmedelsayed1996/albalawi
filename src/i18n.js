@@ -7,7 +7,7 @@ i18n
     resources: {
       en: {
         translation: {
-          navbar: { home: "Home", about: "About-Us", contact: "Contact-Us", services: "Our Services", vision: "Vision and Mission",btn:"Appointment" },
+          navbar: { home: "Home", about: "About-Us", contact: "Contact-Us", services: "Our Services", vision: "Vision and Mission", btn: "Appointment" },
           hero: {
             head: "Feisal Al-Balawi Law Firm is one of the leading legal offices in the Kingdom of Saudi Arabia. The firm brings together a team of qualified lawyers and consultants dedicated to providing comprehensive and professional legal solutions that meet the needs of individuals, corporations, and government entities",
             prev: "Book Your Consultation Now",
@@ -40,12 +40,43 @@ i18n
             • Notarization of company contracts, mortgages, and commercial agreements.
             • Electronic notarization services through judicial platforms.• Real estate registration.`,
             prev7: "Providing arbitration and legal mediation services to resolve commercial and civil disputes in a professional and fast manner.",
+          },
+          values: {
+            title: "Our Core Values",
+            head: "Professionalism",
+            head2: "Integrity",
+            head3: "Credibility",
+            head4: "Creativity",
+            head5: "Responsibility",
+            head6: "Sound Understanding",
+            head7: "Excellence",
+            head8: "Confidentiality",
+            prev: "Performing work according to the highest legal standards and best practices.",
+            prev2: "A complete commitment to transparency and honesty in every procedure or consultation.",
+            prev3: "Mutual trust between the client and the firm is a fundamental pillar of every relationship.",
+            prev4: "Developing practical and effective legal solutions tailored to each case.",
+            prev5: "Taking full responsibility towards clients and the community.",
+            prev6: "Accurately understanding client needs and providing appropriate solutions.",
+            prev7: "Continuously striving to deliver service that exceeds expectations.",
+            prev8: "Complete protection of client data and information.",
+          },
+          motto: {
+            head: "Our Motto",
+            prev: "Exceeding Client Expectations."
+          },
+          vision: {
+            head: "Our Vision & Mission",
+            prev: "Building a foundation of trust, innovation, and integrity in legal services across the Kingdom.",
+            title: "Vision",
+            parag: "To be Leading Legal Destination in the Kingdom of Saudi Arabia by offering Innovative, Efficient, and High-Quality Legal Service that Meet our clients’ Aspirations for Justice and Rights Protection.",
+            title2: "Mission",
+            parag2: "We aim to build a legacy of credibility and integrity in delivering legal services that reinforce client confidence in their legal representatives, while promoting social responsibility and spreading legal awareness.",
           }
         }
       },
       ar: {
         translation: {
-          navbar: { home: "الرئيسة", about: "من نحن", contact: "تواصل معنا", services: "خدماتنا", vision: "رؤيتنا",btn:"احجز ميعاد" },
+          navbar: { home: "الرئيسة", about: "من نحن", contact: "تواصل معنا", services: "خدماتنا", vision: "رؤيتنا", btn: "احجز ميعاد" },
           hero: {
             head: "مكتب فيصل البلوي للمحاماة من المكاتب القانونية الرائدة في المملكة العربية السعودية. يضم المكتب فريقًا من المحامين والمستشارين المؤهلين، ملتزمين بتقديم حلول قانونية شاملة ومهنية تلبي احتياجات الأفراد والشركات والجهات الحكومية",
             prev: "احجز استشارتك الآن",
@@ -78,6 +109,37 @@ i18n
 • توثيق عقود الشركات والرهون العقارية والاتفاقيات التجارية.
 • خدمات التوثيق الإلكتروني عبر المنصات القضائية. • تسجيل العقارات.`,
             prev7: "تقديم خدمات التحكيم والوساطة القانونية لحل النزاعات التجارية والمدنية بشكل احترافي وسريع.",
+          },
+          values: {
+            title: "قيمنا الأساسية",
+            head: "المهنية",
+            head2: "النزاهة",
+            head3: "المصداقية",
+            head4: "الإبداع ",
+            head5: "المسؤولية",
+            head6: "الفهم السليم",
+            head7: "التميز",
+            head8: "السرية",
+            prev: "أداء العمل وفق أعلى المعايير القانونية والممارسات المتعارف عليها.",
+            prev2: "التزام كامل بالشفافية والأمانة في كل إجراء أو استشارة.",
+            prev3: "الثقة المتبادلة بين العميل والمكتب ركيزة أساسية في كل علاقة.",
+            prev4: "ابتكار حلول قانونية عملية وفعالة تتناسب مع كل حالة.",
+            prev5: "تحمل كامل المسؤولية تجاه العملاء والمجتمع.",
+            prev6: "استيعاب دقيق لاحتياجات العملاء وتقديم حلول مناسبة.",
+            prev7: "السعي الدائم لتقديم خدمة تفوق التوقعات.",
+            prev8: "حماية تامة لبيانات ومعلومات العملاء.",
+          },
+          motto: {
+            head: "شعارنا",
+            prev: "نتجاوز توقعات عملائنا"
+          },
+          vision: {
+            head: "رؤيتنا  & رسالتنا ",
+            prev: "بناء أسس الثقة والابتكار والنزاهة في الخدمات القانونية في جميع أنحاء المملكة.",
+            title: "رؤيتنا ",
+            parag: "أن نكون الوجهة القانونية الأولى في المملكة العربية السعودية، من خلال تقديم خدمات نوعية متطورة، تتّسم بالاحتراف والكفاءة والابتكار، وتواكب تطلعات عملائنا نحو العدالة وحماية الحقوق.",
+            title2: "رسالتنا ",
+            parag2: "نهدف إلى بناء إرثٍ من المصداقية والنزاهة في تقديم الخدمات القانونية، يرسّخ ثقة العملاء في ممثليهم القانونيين. كما نلتزم بالمساهمة المجتمعية عبر نشر الوعي القانوني وتعزيز الثقافة الحقوقية، انسجامًا مع قيم العدالة التي نؤمن بها. ",
           }
         }
       }

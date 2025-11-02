@@ -1,6 +1,8 @@
 import React from 'react'
+import { useTranslation } from 'react-i18next';
 
 function Contact() {
+    const { t, i18n } = useTranslation();
     return (
         < section className="flex py-16 lg:px-16 xl:px-28" >
             <div className="flex overflow-hidden relative flex-col justify-center  w-full rounded-3xl md:min-h-[332px] max-md:p-5 md:p-10 max-md:max-w-full">
@@ -9,10 +11,10 @@ function Contact() {
                 <div className="flex xl:gap-3 relative justify-center items-center flex-col lg:flex-row w-full">
                     <div className="flex flex-col my-auto text-center ">
                         <div className="text-4xl font-bold text-white ">
-                            Our Motto
+                            {t("motto.head")}
                         </div>
                         <div className="mt-6 text-2xl font-semibold md:text-3xl text-white lg:leading-[51px] ">
-                            "Exceeding Client Expectations."
+                            " {t("motto.prev")} "
                         </div>
                     </div>
                     {/* <a
