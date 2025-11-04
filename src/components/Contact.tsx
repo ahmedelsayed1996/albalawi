@@ -1,23 +1,30 @@
 import React from 'react'
 import { useTranslation } from 'react-i18next';
+import './sectionAnimations.css'; 
 
 function Contact() {
     const { t, i18n } = useTranslation();
     return (
-        < section className="flex py-16 lg:px-16 xl:px-28" >
-            <div className="flex overflow-hidden relative flex-col justify-center  w-full rounded-3xl md:min-h-[332px] max-md:p-5 md:p-10 max-md:max-w-full">
-                <img src="/contactbanner.png" width={800} height={500} alt="flag"
-                    className="object-cover absolute inset-0 size-full" />
+        <section className="flex py-16 lg:px-16 xl:px-28 fade-in-section">
+            <div className="flex overflow-hidden relative flex-col justify-center w-full rounded-3xl md:min-h-[332px] max-md:p-5 md:p-10 max-md:max-w-full">
+                <img
+                    src="/contactbanner.png"
+                    width={800}
+                    height={500}
+                    alt="flag"
+                    className="object-cover absolute inset-0 size-full"
+                />
                 <div className="flex xl:gap-3 relative justify-center items-center flex-col lg:flex-row w-full">
-                    <div className="flex flex-col my-auto text-center ">
-                        <div className="text-4xl font-bold text-white ">
+                    <div className="flex flex-col my-auto text-center slide-up">
+                        <div className="text-4xl font-bold text-white">
                             {t("motto.head")}
                         </div>
-                        <div className="mt-6 text-2xl font-semibold md:text-3xl text-white lg:leading-[51px] ">
+                        <div className="mt-6 text-2xl font-semibold md:text-3xl text-white lg:leading-[51px]">
                             " {t("motto.prev")} "
                         </div>
                     </div>
-                    {/* <a
+                </div>
+                {/* <a
                         href={`/contact`}
                         className="flex gap-1 w-1/2 xl:w-[626px] xl:h-[68px] justify-center items-center text-base font-medium tracking-wide text-white  bg-primary py-2 md:py-4 mt-5 lg:mt-0 rounded-[64px]"
                     >
@@ -54,9 +61,8 @@ function Contact() {
                                 <path d="M20.5 12L3.67 12" stroke="white" strokeWidth="1.5" strokeMiterlimit="10" strokeLinecap="round" strokeLinejoin="round" />
                             </svg>}
                     </a> */}
-                </div>
             </div>
-        </section >
+        </section>
     )
 }
 

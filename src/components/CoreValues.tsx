@@ -14,8 +14,8 @@ function CoreValues() {
 
             <div className="relative ">
 
-                <div className="grid gap-2 lg:gap-7 px-5 lg:px-16 xl:px-28 py-0 grid-cols-[repeat(4,1fr)] max-md:grid-cols-[repeat(2,1fr)]  max-sm:grid-cols-[1fr] my-5">
-                    <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
+                <div className=" grid gap-2 lg:gap-7 px-5 lg:px-16 xl:px-28 py-0 grid-cols-[repeat(4,1fr)] max-md:grid-cols-[repeat(2,1fr)]  max-sm:grid-cols-[1fr] my-5">
+                    <div className="card relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
                             className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}
@@ -40,7 +40,7 @@ function CoreValues() {
                             </div>
                         </div>
                     </div>
-                    <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
+                    <div className="card relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
                             className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}
@@ -65,7 +65,7 @@ function CoreValues() {
                             </div>
                         </div>
                     </div>
-                    <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
+                    <div className="card relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
                             className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}
@@ -83,14 +83,14 @@ function CoreValues() {
                                 </div>
                             </div>
                         </div>
-                        <div className="flex flex-col gap-1 p-5 pt-40">
+                        <div className="card flex flex-col gap-1 p-5 pt-40">
                             <div className="text-xl font-bold text-zinc-900">{t("values.head3")}</div>
                             <div className="text-base font-normal tracking-wide leading-6 text-zinc-800">
                                 {t("values.prev3")}
                             </div>
                         </div>
                     </div>
-                    <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
+                    <div className="card relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
                             className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}
@@ -131,8 +131,8 @@ function CoreValues() {
                         </div>
                     </div>
                 </div>
-                <div className="grid gap-2 lg:gap-7 px-5 lg:px-16 xl:px-28 py-0 grid-cols-[repeat(4,1fr)] max-md:grid-cols-[repeat(2,1fr)]  max-sm:grid-cols-[1fr] my-5">
-                    <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
+                <div className=" grid gap-2 lg:gap-7 px-5 lg:px-16 xl:px-28 py-0 grid-cols-[repeat(4,1fr)] max-md:grid-cols-[repeat(2,1fr)]  max-sm:grid-cols-[1fr] my-5">
+                    <div className="card relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
                             className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}
@@ -157,7 +157,7 @@ function CoreValues() {
                             </div>
                         </div>
                     </div>
-                    <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
+                    <div className="card relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
                             className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}
@@ -182,7 +182,7 @@ function CoreValues() {
                             </div>
                         </div>
                     </div>
-                    <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
+                    <div className=" card relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
                             className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}
@@ -207,7 +207,7 @@ function CoreValues() {
                             </div>
                         </div>
                     </div>
-                    <div className="relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
+                    <div className=" card relative flex bg-white rounded-2xl border border-solid border-zinc-100 max-sm:w-full overflow-hidden">
                         <div
                             className={`absolute flex ${i18n.language == "en" ? "left-[17px]" : "left-[-70px]"
                                 }  h-[163px] top-[-26px] w-[163px]`}

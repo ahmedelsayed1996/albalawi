@@ -5,7 +5,7 @@ function Objectives() {
     const { t, i18n } = useTranslation();
 
     return (
-        < section className="flex justify-between items-start gap-10 px-10 lg:px-20 xl:px-28 py-12  max-sm:px-[25px] xl:py-16 my-0  max-md:flex-col  bg-neutral-50" >
+        < section className="objectives-section flex justify-between items-start gap-10 px-10 lg:px-20 xl:px-28 py-12  max-sm:px-[25px] xl:py-16 my-0  max-md:flex-col  bg-neutral-50" >
             <div className="flex flex-col flex-1 gap-4  max-md:w-full ">
                 <div className="flex w-full mb-4">
                     <div className="font-medium text-xl sm:text-xl md:text-3xl leading text-start border-s-4 border-[#3E841D] border-solid ps-2">
