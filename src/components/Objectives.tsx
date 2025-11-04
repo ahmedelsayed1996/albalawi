@@ -9,8 +9,7 @@ function Objectives() {
             <div className="flex flex-col flex-1 gap-4  max-md:w-full ">
                 <div className="flex w-full mb-4">
                     <div className="font-medium text-xl sm:text-xl md:text-3xl leading text-start border-s-4 border-[#3E841D] border-solid ps-2">
-                        {/* {t("navbar.services")} */}
-                        Objectives
+                        {t("objectives.head")}
                     </div>
                 </div>
                 <div className='bg-white rounded flex p-4 gap-6'>
@@ -26,8 +25,8 @@ function Objectives() {
                         </div>
                     </div>
                     <div>
-                        <h3 className='text-2xl font-medium'>Professionalism</h3>
-                        <p className='text-base'>Provide Professional Legal Services within Defined Timelines and fair Costs</p>
+                        <h3 className='text-2xl font-medium'>{t("objectives.title")}</h3>
+                        <p className='text-base'>{t("objectives.prev")}</p>
                     </div>
                 </div>
                 <div className='bg-white rounded flex p-4 gap-6'>
@@ -41,8 +40,8 @@ function Objectives() {
                         </div>
                     </div>
                     <div>
-                        <h3 className='text-2xl font-medium'>Client Trust</h3>
-                        <p className='text-base'>Earn client trust through commitment, transparency, and honesty.</p>
+                       <h3 className='text-2xl font-medium'>{t("objectives.title2")}</h3>
+                        <p className='text-base'>{t("objectives.prev2")}</p>
                     </div>
                 </div>
                 <div className='bg-white rounded flex p-4 gap-6'>
@@ -59,8 +58,8 @@ function Objectives() {
                         </div>
                     </div>
                     <div>
-                        <h3 className='text-2xl font-medium'>Confidentiality</h3>
-                        <p className='text-base'>Ensure complete confidentiality at all stages.</p>
+                        <h3 className='text-2xl font-medium'>{t("objectives.title3")}</h3>
+                        <p className='text-base'>{t("objectives.prev3")}</p>
                     </div>
                 </div>
                 <div className='bg-white rounded flex p-4 gap-6'>
@@ -74,8 +73,8 @@ function Objectives() {
                         </div>
                     </div>
                     <div>
-                        <h3 className='text-2xl font-medium'>Team Expertise</h3>
-                        <p className='text-base'>Leverage team expertise to achieve client satisfaction.</p>
+                        <h3 className='text-2xl font-medium'>{t("objectives.title4")}</h3>
+                        <p className='text-base'>{t("objectives.prev4")}</p>
                     </div>
                 </div>
                 <div className='bg-white rounded flex p-4 gap-6'>
@@ -89,8 +88,8 @@ function Objectives() {
                         </div>
                     </div>
                     <div>
-                        <h3 className='text-2xl font-medium'>Legal Development</h3>
-                        <p className='text-base'>Develop legal practices in line with digital transformation.</p>
+                        <h3 className='text-2xl font-medium'>{t("objectives.title5")}</h3>
+                        <p className='text-base'>{t("objectives.prev5")}</p>
                     </div>
                 </div>
             </div >

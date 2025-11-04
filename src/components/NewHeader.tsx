@@ -363,7 +363,7 @@ const NewHeader: FC = () => {
                 </div>
               </div>
               {/* </div> */}
-              <div className="bg-[#3E841D] px-2 py-0 rounded-md text-white">
+              <div className="bg-[#3E841D] px-3 py-0 rounded-md text-white">
                 {t("navbar.btn")}
               </div>
             </div>

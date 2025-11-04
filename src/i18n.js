@@ -71,6 +71,36 @@ i18n
             parag: "To be Leading Legal Destination in the Kingdom of Saudi Arabia by offering Innovative, Efficient, and High-Quality Legal Service that Meet our clients’ Aspirations for Justice and Rights Protection.",
             title2: "Mission",
             parag2: "We aim to build a legacy of credibility and integrity in delivering legal services that reinforce client confidence in their legal representatives, while promoting social responsibility and spreading legal awareness.",
+          },
+          objectives: {
+            head: "Our Objectives",
+            title: "Professionalism",
+            title2: "Client Trust",
+            title3: "Confidentiality",
+            title4: "Team Expertise",
+            title5: "Legal Development",
+            prev: "Provide Professional Legal Services within Defined Timelines and fair Costs",
+            prev2: "Earn client trust through commitment, transparency, and honesty.",
+            prev3: "Ensure complete confidentiality at all stages.",
+            prev4: "Leverage team expertise to achieve client satisfaction.",
+            prev5: "Develop legal practices in line with digital transformation.",
+          },
+          appointment: {
+            head: "Appointments and Consultations",
+            head2: " Clients can book a legal consultation appointment via phone or in person.",
+            head3: "In-Person Consultation Available",
+            head4: "Book Appointment",
+          },
+          team: {
+            head: "Our Teams",
+            prev: "Our team consists of a select group of licensed lawyers and legal consultants accredited by the Ministry of Justice and the Saudi Bar Association. They bring specialized expertise in commercial, civil, administrative, and real estate law. We believe our success is rooted in teamwork, competence, and a shared commitment to the pursuit of justice."
+          },
+          footer: {
+            prev: "Since its establishment in 2016 in Riyadh, Feisal Al-Balawi Law Firm and Notarization has been redefining the concept of legal services by combining professionalism, integrity, and innovation",
+            head: "Feisal Al-Balawi Law Firm and Notarization",
+            head2: "Licensed Lawyers & Legal Consultants",
+            head3: "Riyadh, Saudi Arabia – Anas Bin Malik Road – Al Narjis District",
+            head4: "© 2025 Feisal Al-Balawi Law Firm and Notarization. All Rights Reserved.",
           }
         }
       },
@@ -140,6 +170,36 @@ i18n
             parag: "أن نكون الوجهة القانونية الأولى في المملكة العربية السعودية، من خلال تقديم خدمات نوعية متطورة، تتّسم بالاحتراف والكفاءة والابتكار، وتواكب تطلعات عملائنا نحو العدالة وحماية الحقوق.",
             title2: "رسالتنا ",
             parag2: "نهدف إلى بناء إرثٍ من المصداقية والنزاهة في تقديم الخدمات القانونية، يرسّخ ثقة العملاء في ممثليهم القانونيين. كما نلتزم بالمساهمة المجتمعية عبر نشر الوعي القانوني وتعزيز الثقافة الحقوقية، انسجامًا مع قيم العدالة التي نؤمن بها. ",
+          },
+          objectives: {
+            head: "أهدافنا",
+            title: "الاحترافية",
+            title2: "ثقة العميل",
+            title3: "السرية",
+            title4: "خبرة الفريق",
+            title5: "التطوير القانوني",
+            prev: "	تقديم خدمات قانونية احترافية ضمن أطر زمنية محددة وبتكلفة عادلة.",
+            prev2: "	كسب ثقة العملاء من خلال الالتزام، الشفافية، والمصداقية.",
+            prev3: "	ضمان السرية التامة في جميع مراحل التعامل.",
+            prev4: "	تسخير جهود فريق العمل لخدمة العملاء وتحقيق أعلى درجات الرضا.",
+            prev5: "	تطوير أساليب العمل القانونية بما يواكب التحول الرقمي في الخدمات العدلية.",
+          },
+          appointment: {
+            head: "المواعيد والاستشارات",
+            head2: "يمكن للعملاء حجز موعد استشارة قانونية عبر الهاتف أو شخصيًا.",
+            head3: "الاستشارة الشخصية متاحة",
+            head4: "حجز موعد",
+          },
+          team: {
+            head: "فريق العمل ",
+            prev: "يتكوّن فريق المكتب من نخبة من المحامين والمستشارين المرخصين لدى وزارة العدل والهيئة السعودية للمحامين، يتميزون بخبرة قانونية متخصصة في القضايا التجارية، المدنية، الإدارية، والعقارية. نؤمن بأن نجاحنا يقوم على العمل الجماعي، الكفاءة، والالتزام برسالة العدالة."
+          },
+          footer: {
+            prev: "منذ تأسيسها عام ٢٠١٦ في الرياض، أعادت شركة فيصل البلوي للمحاماة والتوثيق تعريف مفهوم الخدمات القانونية من خلال الجمع بين الاحترافية والنزاهة والابتكار",
+            head: "شركة فيصل البلوي للمحاماة والتوثيق",
+            head2: "محامون ومستشارون قانونيون مرخصون",
+            head3: "الرياض، المملكة العربية السعودية - طريق أنس بن مالك - حي النرجس",
+            head4: "© ٢٠٢٥ شركة فيصل البلوي للمحاماة والتوثيق. جميع الحقوق محفوظة",
           }
         }
       }
